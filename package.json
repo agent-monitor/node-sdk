@@ -1,0 +1,17 @@
+{
+  "name": "@agentmonitor/sdk",
+  "version": "0.2.4",
+  "author": "Agent Monitor <hello@agentmonitor.io>",
+  "homepage": "https://agentmonitor.io",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.s.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.1.0",
+    "typescript": "^5.9.2"
+  }
+}
