@@ -2,7 +2,7 @@ import type { IncomingMessage } from 'node:http';
 import type { Request as ExpressRequest } from 'express';
 import * as https from 'https';
 
-const AGENT_MONITOR_SDK_VERSION = '0.2.4';
+const AGENT_MONITOR_SDK_VERSION = '0.2.5';
 
 export type Headers = Record<string, string | Array<string> | undefined>;
 
@@ -31,7 +31,7 @@ export class AgentMonitor {
 		if (!token) throw new Error('Agent Monitor requires a token to function!');
 
 		const defaultConfig = {
-			endpoint: "https://api.agentmonitor.io/v1/track",
+			endpoint: "https://ingest.eu.agentmonitor.io/",
 		};
 
 		this.token = token;
